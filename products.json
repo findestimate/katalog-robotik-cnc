@@ -1,4 +1,4 @@
-[
+ [
   {
     "id": "sbr12uu-12mm-glodok",
     "category": "SBR-UU (Linear Slide Block)",
@@ -239,7 +239,7 @@
     "id": "scs8uu-8mm-centi",
     "category": "SCS-UU (Standard Closed Block)",
     "title": "SCS8UU — 8mm (CENTI Store)",
-    "image": "images/Centi store-scs-uu-1.jpg",
+    "image": "images/LSB-SCS-UU/Centi store-scs-uu-1.jpg",
     "summary": "Linear slide block tertutup SCS8UU (SC8UU) dengan bearing internal LM8UU untuk poros/as diameter 8 mm. Rumah aluminium presisi untuk mekanisme gerak linear CNC, printer 3D, dan proyek robotik.",
     "specs": [
       [
@@ -272,11 +272,15 @@
       ],
       [
         "Lokasi",
-        "Yogyakarta"
+        "Sleman - Yogyakarta"
       ]
     ],
-    "priceRange": "16.900",
+    "priceRange": "Rp16.400 - 16.900",
     "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/8fUrdWapSn"
+      },
       {
         "market": "lazada",
         "url": "https://s.lazada.co.id/s.0gBka2?t=p-i5EGffn-s22vfpIr"
@@ -287,7 +291,7 @@
     "id": "scs10uu-10mm-centi",
     "category": "SCS-UU (Standard Closed Block)",
     "title": "SCS10UU — 10mm (CENTI Store)",
-    "image": "images/Centi store-scs-uu-1.jpg",
+    "image": "images/LSB-SCS-UU/Centi store-scs-uu-1.jpg",
     "summary": "Linear slide block tertutup SCS10UU (SC10UU) dengan bearing internal LM10UU untuk poros/as diameter 10 mm. Desain box aluminium kokoh dengan 4 lubang baut pemasangan untuk aplikasi CNC dan robotik.",
     "specs": [
       [
@@ -323,8 +327,12 @@
         "Yogyakarta"
       ]
     ],
-    "priceRange": "25.000",
+    "priceRange": "22.000 - 25.000",
     "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/8fUrdWapSn"
+      },
       {
         "market": "lazada",
         "url": "https://s.lazada.co.id/s.0ThY9t?t=p-i5EGFfu-s9bzlOq"
@@ -335,7 +343,7 @@
     "id": "scs10uu-10mm-jogjarobotika",
     "category": "SCS-UU (Standard Closed Block)",
     "title": "SCS10UU — 10mm (jogjarobotika)",
-    "image": "images/jogjarobotika - SCS10UU.jpg",
+    "image": "images/LSB-SCS-UU/jogjarobotika - SCS10UU.jpg",
     "summary": "Linear bearing slide block SCS10UU tertutup untuk as diameter 10mm. Cocok untuk mesin CNC mini dan 3D printer.",
     "specs": [
       [
@@ -379,7 +387,7 @@
     "id": "scs12uu-12mm-jogjarobotika",
     "category": "SCS-UU (Standard Closed Block)",
     "title": "SCS12UU / SC12UU — 12mm (jogjarobotika)",
-    "image": "images/jogjarobotika - SCS12UU.jpg",
+    "image": "images/LSB-SCS-UU/jogjarobotika - SCS12UU.jpg",
     "summary": "Linear bearing slide block SCS12UU tertutup untuk as diameter 12mm. Cocok untuk mesin CNC mini dan 3D printer.",
     "specs": [
       [
@@ -419,7 +427,7 @@
     "id": "scs12uu-12mm-tokopucang",
     "category": "SCS-UU (Standard Closed Block)",
     "title": "SCS12UU / SC12UU — 12mm (tokopucang)",
-    "image": "images/tokopucang - Linear bearing block SC12UU.jpg",
+    "image": "images/LSB-SCS-UU/tokopucang - Linear bearing block SC12UU.jpg",
     "summary": "Closed-type aluminium alloy housing SCS12UU dengan resin retainer untuk mengurangi kebisingan dan gesekan. Cocok untuk 3D printer, CNC, dan peralatan robotik.",
     "specs": [
       [
@@ -463,7 +471,7 @@
     "id": "scs-uu-8-10-12-13mm-centi",
     "category": "SCS-UU (Standard Closed Block)",
     "title": "SCS8UU / SCS10UU / SCS12UU / SCS13UU — 8–13mm (CENTI Store)",
-    "image": "images/CENTI Store - Linear Slide Block 8mm 10mm 12mm.jpg",
+    "image": "images/LSB-SCS-UU/Centi store-scs-uu-1.jpg",
     "summary": "Varian linear slide block SCS-UU (LM bearing internal + housing aluminium alloy) ukuran 8mm, 10mm, 12mm, dan 13mm untuk CNC router.",
     "specs": [
       [
@@ -503,7 +511,7 @@
     "id": "scs16uu-16mm-tokopucang",
     "category": "SCS-UU (Standard Closed Block)",
     "title": "SCS16UU / SC16UU — 16mm (tokopucang)",
-    "image": "images/tokopucang - Linear bearing block SC16UU.jpg",
+    "image": "images/LSB-SCS-UU/tokopucang - Linear bearing block SC16UU.jpg",
     "summary": "Closed-type aluminium alloy housing SCS16UU dengan resin retainer untuk gesekan rendah dan kebisingan minim. Cocok untuk CNC, 3D printer, dan otomasi.",
     "specs": [
       [
@@ -551,7 +559,7 @@
     "id": "scs20uu-20mm-qiji",
     "category": "SCS-UU (Standard Closed Block)",
     "title": "SCS20UU (LBB-SCS20UU) — 20mm (QIJI)",
-    "image": "images/Linear Slide Block SCS12UU Linear Bearing Block 20 Mm.jpg",
+    "image": "images/LSB-SCS-UU/Linear Slide Block SCS12UU Linear Bearing Block 20 Mm.jpg",
     "summary": "Linear bearing block SCS20UU untuk batang/as stainless steel 20mm. Dilengkapi lubang sekrup pelumas di sisi samping, bahan aluminium alloy anti karat.",
     "specs": [
       [
@@ -603,7 +611,7 @@
     "id": "scs20uu-20mm-vientiane-k",
     "category": "SCS-UU (Standard Closed Block)",
     "title": "SCS20UU (LBB-SCS20UU) — 20mm (Vientiane-K)",
-    "image": "images/Vientiane-K - SCS20UU Linear Slide Block.jpg",
+    "image": "images/LSB-SCS-UU/Linear Slide Block SCS12UU Linear Bearing Block 20 Mm.jpg",
     "summary": "Linear bearing block SCS20UU untuk as diameter 20mm dengan bodi aluminium alloy warna silver. Cocok untuk CNC dan 3D printer.",
     "specs": [
       [
@@ -703,7 +711,7 @@
     "id": "scs25uu-25mm-centi",
     "category": "SCS-UU (Standard Closed Block)",
     "title": "SCS25UU — 25mm (CENTI Store)",
-    "image": "images/Centi store-scs-uu-1.jpg",
+    "image": "images/LSB-SCS-UU/Centi store-scs-uu-1.jpg",
     "summary": "Linear slide block tertutup SCS25UU (SC25UU) dengan bearing internal LM25UU untuk poros/as diameter 25 mm. Memberikan gerakan lurus halus, stabil, dan presisi untuk mekanisme beban berat.",
     "specs": [
       [
@@ -751,7 +759,7 @@
     "id": "scs30uu-30mm-centi",
     "category": "SCS-UU (Standard Closed Block)",
     "title": "SCS30UU — 30mm (CENTI Store)",
-    "image": "images/Centi store-scs-uu-1.jpg",
+    "image": "images/LSB-SCS-UU/Centi store-scs-uu-1.jpg",
     "summary": "Linear slide block tertutup SCS30UU (SC30UU) dengan bearing internal LM30UU untuk poros/as diameter 30 mm. Dirancang untuk aplikasi beban berat dengan kekakuan tinggi pada mesin CNC dan sistem otomasi.",
     "specs": [
       [
@@ -799,7 +807,7 @@
     "id": "scs16luu-scs20luu-centi",
     "category": "SCS-LUU (Long Type Block)",
     "title": "SCS16LUU / SCS20LUU — 16mm & 20mm (CENTI Store)",
-    "image": "images/CENTI Store - SCS16LUU-SCS20LUU.jpg",
+    "image": "images/LSB-SCS-LUU/CENTI Store - SCS16LUU-SCS20LUU.jpg",
     "summary": "Linear slide block tipe panjang SCS16LUU (16mm) dan SCS20LUU (20mm) dengan bearing internal LMLUU dan housing aluminium alloy untuk CNC router.",
     "specs": [
       [
@@ -839,7 +847,7 @@
     "id": "scs-luu-8-20mm-maxima",
     "category": "SCS-LUU (Long Type Block)",
     "title": "SCS-LUU Long Type — 8 / 10 / 12 / 16 / 20mm (Maxima Toko)",
-    "image": "images/Maxima Toko - Linear Slide Block-SCS-LUU.jpg",
+    "image": "images/LSB-SCS-LUU/Maxima Toko - Linear Slide Block-SCS-LUU.jpg",
     "summary": "Linear bearing block tipe panjang (Long Type) untuk stabilitas beban lebih tinggi. Tersedia varian 8mm hingga 20mm dengan housing aluminium dan bearing dalam baja krom.",
     "specs": [
       [
@@ -883,7 +891,7 @@
     "id": "egh15ca-15mm-glodok",
     "category": "EGH / SMH (Linear Rail Block)",
     "title": "EGH15CA — 15mm (GLODOK INOVASI TEKNIKA)",
-    "image": "images/linear guide blok bearing sliding egh 15.jpg",
+    "image": "images/LRB-EGH-SMH/linear guide blok bearing sliding egh 15.jpg",
     "summary": "Linear guide block EGH15CA (block only, brand China bukan Hiwin) untuk rail tipe EGH15 atau EGR15 lebar 15mm.",
     "specs": [
       [
@@ -923,7 +931,7 @@
     "id": "smh20az0n-20mm-flange",
     "category": "EGH / SMH (Linear Rail Block)",
     "title": "SLM SMH20AZ0N — 20mm Flange Block (Toko Listrik Jakarta)",
-    "image": "images/Toko Listrik Jakarta - SMH20AZ0N.jpg",
+    "image": "images/LRB-EGH-SMH/Toko Listrik Jakarta - SMH20AZ0N.jpg",
     "summary": "Linear guide block SLM Silent Series tipe Flange (block only), interchangeable dengan Hiwin HGW20CA / THK HSR20A. High rigidity, high load, dan high speed.",
     "specs": [
       [
@@ -963,7 +971,7 @@
     "id": "smh20bz0n-20mm-square",
     "category": "EGH / SMH (Linear Rail Block)",
     "title": "SLM SMH20BZ0N — 20mm Square Block (Toko Listrik Jakarta)",
-    "image": "images/Toko Listrik Jakarta - SMH20BZ0N.jpg",
+    "image": "images/LRB-EGH-SMH/Toko Listrik Jakarta - SMH20BZ0N.jpg",
     "summary": "Linear guide block SLM Silent Series tipe Square (block only), interchangeable dengan Hiwin HGH20CA / THK HSR20R. High rigidity, high load, dan high precision.",
     "specs": [
       [
@@ -1003,7 +1011,7 @@
     "id": "smh30az0n-30mm-flange",
     "category": "EGH / SMH (Linear Rail Block)",
     "title": "SLM SMH30AZ0N — 30mm Flange Block (Toko Listrik Jakarta)",
-    "image": "images/Toko Listrik Jakarta - SMH30AZ0N.jpg",
+    "image": "images/LRB-EGH-SMH/Toko Listrik Jakarta - SMH30AZ0N.jpg",
     "summary": "Linear guide block SLM Silent Series tipe Flange ukuran 30mm (block only), interchangeable dengan Hiwin HGW30CA / THK HSR30A.",
     "specs": [
       [
@@ -1043,7 +1051,7 @@
     "id": "kp000-10mm-centi",
     "category": "Pillow Block Bearing (KP Series)",
     "title": "KP000 — 10mm Pillow Block Bearing (CENTI Store)",
-    "image": "images/Centi store - kp000.jpg",
+    "image": "images/PBB-KP-SERIES/Centi store - kp000.jpg",
     "summary": "Insert bearing / pillow block shaft support tipe KP000 (KP00) untuk poros silinder diameter dalam 10 mm. Dudukan baut 2 lubang untuk menopang putaran as pada proyek CNC, conveyor ringan, dan robotik.",
     "specs": [
       [
@@ -1091,7 +1099,7 @@
     "id": "shaft-ss304-4mm-centi",
     "category": "Linear Shaft / Smooth Rod (SS304)",
     "title": "As Shaft Stainless Steel 304 — 4mm / 10cm (CENTI Store)",
-    "image": "images/Centi store - shaft as ss 304 4mm.jpg",
+    "image": "images/shf-as/Centi store - shaft as ss 304 4mm.jpg",
     "summary": "Batang as halus (smooth rod) Stainless Steel 304 diameter 4 mm merk Korea, dijual per 10 cm (maks. panjang kirim 1,5 m). Bisa request potongan; tanpa catatan dikirim utuh.",
     "specs": [
       [
@@ -1139,7 +1147,7 @@
     "id": "shaft-ss304-8mm-centi",
     "category": "Linear Shaft / Smooth Rod (SS304)",
     "title": "As Shaft Stainless Steel 304 — 8mm / 10cm (CENTI Store)",
-    "image": "images/Centi store - shaft as ss 304 8mm.jpg",
+    "image": "images/shf-as/Centi store - shaft as ss 304 8mm.jpg",
     "summary": "Batang as halus (smooth rod) Stainless Steel 304 diameter 8 mm merk Korea, teruji presisi dengan bearing LM8UU (tidak goyang). Dijual per 10 cm (maks. 1,5 m), bisa request potongan.",
     "specs": [
       [
@@ -1187,7 +1195,7 @@
     "id": "shaft-ss304-12mm-centi",
     "category": "Linear Shaft / Smooth Rod (SS304)",
     "title": "As Shaft Stainless Steel 304 — 12mm / 10cm (CENTI Store)",
-    "image": "images/Centi store - shaft as ss 304 12mm.jpg",
+    "image": "images/shf-as/Centi store - shaft as ss 304 12mm.jpg",
     "summary": "Batang as halus (smooth rod) Stainless Steel 304 diameter 12 mm merk Korea, teruji presisi dengan bearing LM12UU (tidak goyang). Dijual per 10 cm (maks. 1,5 m), bisa request potongan.",
     "specs": [
       [
@@ -1235,7 +1243,7 @@
     "id": "sliding-square-nut-2020-4545-centi",
     "category": "Sliding Nut (Aluminium Profile)",
     "title": "Sliding Square Nut / T-Nut — 2020/3030/4040/4545 (CENTI Store)",
-    "image": "images/Centi store - slde_sqr_nut.jpg",
+    "image": "images/sld-nut/Centi store - slde_sqr_nut.jpg",
     "summary": "Mur geser kotak (sliding square nut / T-nut) untuk pengencang rangka aluminium profile seri 2020, 3030, 4040, dan 4545. Tersedia pilihan ulir M3, M4, M5, M6, hingga M8 sesuai ukuran profil.",
     "specs": [
       [
@@ -1268,11 +1276,15 @@
       ],
       [
         "Lokasi",
-        "Yogyakarta"
+        "Sleman - Yogyakarta"
       ]
     ],
     "priceRange": "1.000 – 4.200",
     "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/7fcO5UMEcA"
+      },
       {
         "market": "lazada",
         "url": "https://s.lazada.co.id/s.0T7IGH?t=p-i6sC4cp-sD46kVM"
