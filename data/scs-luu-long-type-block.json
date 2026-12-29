@@ -1,0 +1,86 @@
+[
+  {
+    "id": "scs16luu-scs20luu-centi",
+    "category": "SCS-LUU (Long Type Block)",
+    "title": "SCS16LUU / SCS20LUU — 16mm & 20mm (CENTI Store)",
+    "image": "images/LSB-SCS-LUU/CENTI Store - SCS16LUU-SCS20LUU.jpg",
+    "summary": "Linear slide block tipe panjang SCS16LUU (16mm) dan SCS20LUU (20mm) dengan bearing internal LMLUU dan housing aluminium alloy untuk CNC router.",
+    "specs": [
+      [
+        "Model",
+        "SCS16LUU (16 mm) / SCS20LUU (20 mm)"
+      ],
+      [
+        "Ukuran / Diameter Dalam",
+        "16 mm / 20 mm"
+      ],
+      [
+        "Rincian Harga",
+        "SCS16LUU: Rp94.000 | SCS20LUU: Rp98.000"
+      ],
+      [
+        "Struktur",
+        "Inside LMLUU ball bearing, outside aluminium alloy"
+      ],
+      [
+        "Toko",
+        "CENTI Store"
+      ],
+      [
+        "Lokasi",
+        "Kab. Sleman"
+      ]
+    ],
+    "priceRange": "94.000 / 98.000",
+    "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/8AYb67ZIWg"
+      }
+    ]
+  },
+  {
+    "id": "scs-luu-8-20mm-maxima",
+    "category": "SCS-LUU (Long Type Block)",
+    "title": "SCS-LUU Long Type — 8 / 10 / 12 / 16 / 20mm (Maxima Toko)",
+    "image": "images/LSB-SCS-LUU/Maxima Toko - Linear Slide Block-SCS-LUU.jpg",
+    "summary": "Linear bearing block tipe panjang (Long Type) untuk stabilitas beban lebih tinggi. Tersedia varian 8mm hingga 20mm dengan housing aluminium dan bearing dalam baja krom.",
+    "specs": [
+      [
+        "Model",
+        "SCS8LUU / SCS10LUU / SCS12LUU / SCS16LUU / SCS20LUU"
+      ],
+      [
+        "Ukuran / Diameter As",
+        "8 mm / 10 mm / 12 mm / 16 mm / 20 mm"
+      ],
+      [
+        "Rincian Harga",
+        "8mm: Rp45.000 | 10mm: Rp45.000 | 12–20mm: cek variasi"
+      ],
+      [
+        "Material",
+        "Aluminium (housing) & baja krom (bearing dalam)"
+      ],
+      [
+        "Harga",
+        "Per 1 pcs"
+      ],
+      [
+        "Toko",
+        "Maxima Toko"
+      ],
+      [
+        "Lokasi",
+        "Kab. Sleman"
+      ]
+    ],
+    "priceRange": "45.000+",
+    "links": [
+      {
+        "market": "shopee",
+        "url": "https://s.shopee.co.id/6AnWj1gFwQ"
+      }
+    ]
+  }
+]

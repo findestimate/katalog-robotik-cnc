@@ -1,0 +1,13 @@
+{
+  "files": [
+    "./data/egh-smh-linear-rail-block.json",
+    "./data/leadscrew-t8.json",
+    "./data/leadscrew-t8-2mm.json",
+    "./data/linear-shaft-smooth-rod-ss304.json",
+    "./data/pillow-block-bearing-kp-series.json",
+    "./data/sbr-uu-linear-slide-block.json",
+    "./data/scs-luu-long-type-block.json",
+    "./data/scs-uu-standard-closed-block.json",
+    "./data/sliding-nut-aluminium-profile.json"
+  ]
+}
